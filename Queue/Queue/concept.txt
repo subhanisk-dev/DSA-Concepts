@@ -1,0 +1,9 @@
+Queue Data Structure : First In First out
+
+operations:
+1.Insert
+2.Delete
+3.peek --[0]
+4.Underflow() -- empty queue nothing to delete
+5.overflow() -- Queue is full
+

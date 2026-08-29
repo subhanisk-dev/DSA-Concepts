@@ -1,0 +1,19 @@
+Methods present in heapq :
+Default for min heap methods
+1.heapify() --
+2.heappush() --
+3.heappop() --
+8.heappushpop() ---
+4.heapreplace() --
+5.nlargest() --
+6.nsmallest() --
+7.merge() --
+
+set an methods for max heap methods
+1.heapify_max()
+2.heappush_max()
+3.heappop_max()
+4.heapreplace_max()
+5.nlargest()
+6.nsmallest()
+7.merge()

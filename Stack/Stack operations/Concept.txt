@@ -1,0 +1,9 @@
+Stack -- Last In First Out
+more than the stack size --stack overflow
+
+opertaions:
+1. push --- append()
+2. pop --- pop()
+3. peek -- stack[-1]
+4. is_empty()
+5. is_full()

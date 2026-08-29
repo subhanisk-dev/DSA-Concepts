@@ -1,0 +1,13 @@
+Collections in Queues: 1.Deque 2.Priority Queue 
+
+from collections import deque
+deque Methods :
+1. appendleft(val)
+2.append
+3.popleft()
+4.pop()
+5.clear
+
+
+stack implementation using queue 
+queue implementations using queue

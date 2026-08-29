@@ -1,0 +1,7 @@
+Impelementations of Stack:
+undo and redo operations using stack on files
+
+compatative:
+1.check balanced or unbalance
+2.adding  unblanced to balanced
+3.removing unblaced to balanced

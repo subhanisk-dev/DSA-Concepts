@@ -1,0 +1,8 @@
+#Tail Recursion
+def aaa(n):
+    if n==0:
+        return
+    print(n,end=' ')
+    aaa(n-1)
+n=int(input("Enter a number: "))
+aaa(n)

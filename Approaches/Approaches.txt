@@ -1,0 +1,5 @@
+Approaches:
+    1.Math
+    2.Naive
+    3.Brute Force
+    4.Back Tracking

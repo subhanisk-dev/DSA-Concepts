@@ -1,0 +1,5 @@
+Applications Used In A.I
+
+1.Infix
+2.Prefix
+3.Postfix

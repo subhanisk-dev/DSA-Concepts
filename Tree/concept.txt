@@ -1,0 +1,10 @@
+Tree Data Structure: Node--carries data edge -- connect two nodes
+
+types of tree :
+1.binary tree
+2.proper tree
+3.perfect tree
+4.sckewed tree
+5.degenerative
+6.n-array
+7.red-black

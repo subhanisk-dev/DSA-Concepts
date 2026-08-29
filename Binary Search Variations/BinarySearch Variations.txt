@@ -1,0 +1,11 @@
+Binary Search Variations: (Space reduction)
+1.Binary Search
+2.Lower bound
+3.Upper bound
+4.First occurence
+5.Last occurenece
+6.Search in rotated array
+7.find peak element
+8.Square root of a number in roated array
+9.Find the rotations count
+10.Rolling Array Technique

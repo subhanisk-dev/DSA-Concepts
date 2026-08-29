@@ -1,0 +1,4 @@
+2-Pointer Approach 
+
+2 sides -> left & right
+1 side -> slow & fast

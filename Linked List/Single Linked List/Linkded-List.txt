@@ -1,0 +1,15 @@
+Head ->Node1 (making this as head for next node adding)->Node2(making this as Head for next node)-->None
+
+Types:
+    1.Single Linked List
+    2.Double Linked List
+    3.Circular Linked List
+
+Single Linked List  Operations:
+                    1.Insertion at end
+                    2.Insertion at begin
+                    3.Deletion at end
+                    4.Deletion at begin
+                    5.insert at pos
+                    6.insert at pos
+

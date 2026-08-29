@@ -1,0 +1,1 @@
+#Time complexity is the computational complexity that describes the amount of time it takes to run an algorithm. It is commonly expressed using big O notation, which characterizes functions according to their growth rates.

@@ -1,0 +1,11 @@
+Recursions
+    1. Base case -end of calling
+    2. recursive calling
+
+Types Of Recurssions:
+    1.Direct
+    2.Indirect
+    3.Tail
+    4.Head
+    5.Tree
+    6.Nested

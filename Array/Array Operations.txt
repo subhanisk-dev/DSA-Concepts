@@ -1,0 +1,9 @@
+Operations in Array Data Structures
+1.Insert at begin/end
+2.Delete at begin/end
+3.Insert/Deleteby position
+4.delete by value
+5.search
+6.update
+7.reverse
+8.rotate left right

@@ -1,0 +1,15 @@
+import heapq
+arr=[4,1,7,3,8]
+heapq.heapify(arr)
+print(arr)
+heapq.heappush(arr,2)
+print(arr)
+heapq.heappop(arr)
+print(arr)
+print(heapq.heappushpop(arr,5))
+print(arr)
+print(heapq.heapreplace(arr,6))
+print(arr)
+print(heapq.nlargest(1,arr))
+print(heapq.nsmallest(2,arr))
+print(list(heapq.merge([1,3,5],[2,4,6])))

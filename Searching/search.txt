@@ -1,0 +1,4 @@
+Search Operations:
+1.Linear 
+2.Binary
+3.jump

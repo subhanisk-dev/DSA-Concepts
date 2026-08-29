@@ -1,0 +1,7 @@
+Traversals of a tree:
+1. in order -->left root right
+2. pre order --> root left right
+3. post order --> left right root
+
+
+Tree uses BFS
